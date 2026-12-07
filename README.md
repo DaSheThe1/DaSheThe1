@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@TrickTicAI"><img alt="Watch on YouTube" src="https://img.shields.io/badge/YouTube-Watch%20TrickTic-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://tricktic.com"><img alt="tricktic.com" src="https://img.shields.io/badge/tricktic.com-Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://tricktic.com"><img alt="tricktic.com" src="https://img.shields.io/badge/Website-tricktic.com-2563EB?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/daniel-shedrinsky/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://www.instagram.com/daniel_shedrinsky/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
