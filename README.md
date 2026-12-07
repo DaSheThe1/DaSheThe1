@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/@TrickTicAI"><img alt="Watch on YouTube" src="https://img.shields.io/badge/YouTube-Watch%20TrickTic-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <a href="https://tricktic.com"><img alt="tricktic.com" src="https://img.shields.io/badge/Website-tricktic.com-2563EB?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/daniel-shedrinsky/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.instagram.com/daniel_shedrinsky/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://www.youtube.com/@TrickTicAI"><img alt="Watch on YouTube" src="assets/badges/youtube-watch-20tricktic-ff0000.svg"></a>
+  <a href="https://tricktic.com"><img alt="tricktic.com" src="assets/badges/website-tricktic-com-2563eb.svg"></a>
+  <a href="https://www.linkedin.com/in/daniel-shedrinsky/"><img alt="LinkedIn" src="assets/badges/linkedin-connect-0a66c2.svg"></a>
+  <a href="https://www.instagram.com/daniel_shedrinsky/"><img alt="Instagram" src="assets/badges/instagram-follow-e4405f.svg"></a>
 </p>
 
 <p align="center">
@@ -81,7 +81,7 @@ Every product gets a live demo you can try in the browser at [tricktic.com](http
 
 <p align="center">
   New builds go live on stream first.<br><br>
-  <a href="https://www.youtube.com/@TrickTicAI"><img alt="Subscribe on YouTube" src="https://img.shields.io/badge/YouTube-Subscribe%20to%20TrickTicAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://www.youtube.com/@TrickTicAI"><img alt="Subscribe on YouTube" src="assets/badges/youtube-subscribe-20to-20trickticai-ff0000.svg"></a>
   <br><br>
   <sub><a href="https://tricktic.com">tricktic.com</a> · <a href="https://tricktic.com/blog/">Blog</a> · <a href="https://tricktic.com/live/">Live</a> · <a href="mailto:contact@tricktic.com">contact@tricktic.com</a></sub>
 </p>
