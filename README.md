@@ -5,8 +5,10 @@
 <h1 align="center">Hi, I'm Daniel 👋</h1>
 
 <p align="center">
-  <b>I build AI-native tools in public, live on stream, under the name <a href="https://tricktic.com">TrickTic</a>.</b><br>
-  Self-hosted wherever I can: my own servers, my own models, my own stack.
+  <b>I love building, and right now I get to build the most exciting stuff out there.</b><br>
+  AI agents that write code, remember what they learn and ping my phone when they need me. Apps that type what you say.<br>
+  Every day there's a new model, a new tool and a new idea to try, and I'm all in on it.<br>
+  I build all of it in the open as <a href="https://tricktic.com">TrickTic</a>, live on stream.
 </p>
 
 <p align="center">
@@ -31,11 +33,12 @@
 
 ## 🌍 Open source
 
+More projects are on their way here.
+
 | Project | What it is | |
 |---|---|---|
 | **[TrickTic Dictate](https://github.com/TrickTicAI/tricktic-dictate)** | Hold a shortcut, speak, and your words are typed into whatever app you're in. Hebrew, English or both. Runs fully on your machine with local Whisper models, or with your own API key. No account, no tracking. | Rust · Tauri · Kotlin<br>[Download](https://tricktic.com/dictate/) · [Google Play](https://play.google.com/store/apps/details?id=com.tricktic.dictate) |
 | **[TrickTic Courses](https://github.com/TrickTicAI/courses)** | Your own online course school on your own server. Hebrew-first, paid straight into your own Grow or Stripe account, no platform fee. Quizzes, certificates, video, memberships, an API and an MCP server for AI agents. | TypeScript · Next.js · PostgreSQL |
-| **[crawl4ai n8n node](https://github.com/DaSheThe1/crawl4ai-custom-node-n8n)** | A custom n8n node for the Crawl4AI web crawler, so n8n workflows can crawl and scrape pages for AI pipelines. | TypeScript · n8n |
 
 ## 🧪 What else I'm building
 
@@ -44,7 +47,7 @@ Every product gets a live demo you can try in the browser at [tricktic.com](http
 | | Product | Status |
 |---|---|---|
 | 🤖 | **[TrickTic ADE](https://tricktic.com/ade/)**: run coding agents on your own machines, follow them from your phone, and answer the moment one needs you. | Invite-only pilot · [Live demo](https://tricktic.com/ade/demo/) |
-| 🧠 | **[TrickTic Memory](https://tricktic.com/memory/)**: long-term memory for coding agents, so what they learn on one task is still there on the next. | Free · [Live demo](https://tricktic.com/memory/demo/) |
+| 🧠 | **[TrickTic Memory](https://tricktic.com/memory/)**: long-term memory for coding agents, so what they learn on one task is still there on the next. | Free · open source soon · [Live demo](https://tricktic.com/memory/demo/) |
 | 📇 | **[TrickTic CRM](https://tricktic.com/crm/)**: a lead inbox for my landing-page clients, with every form lead in one place, stages and follow-ups. In Hebrew. | Private pilot · [Live demo](https://tricktic.com/crm/demo/) |
 | 🎬 | **[TrickTic Studio](https://tricktic.com/studio/)**: turn spoken clips into finished videos with captions, B-roll, music and your branding. | In the works · [Live demo](https://tricktic.com/studio/demo/) |
 | ⏱️ | **[TrickTic Timer](https://tricktic.com/timer/)**: many named timers at once, plus workout routines. Offline, no account, no ads. | [On Google Play](https://play.google.com/store/apps/details?id=com.tricktic.timer) |
