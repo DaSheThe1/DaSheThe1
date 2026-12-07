@@ -1,8 +1,10 @@
 <p align="center">
-  <a href="https://tricktic.com"><img src="assets/banner.webp" alt="TrickTic" width="100%"></a>
+  <a href="https://tricktic.com"><img src="assets/banner-animated.webp" alt="Daniel Shedrinsky: vibe coding the future, live on stream" width="100%"></a>
 </p>
 
-<h1 align="center">Hi, I'm Daniel 👋</h1>
+<p align="center">
+  <img src="assets/typing.svg" alt="I build AI agents that write code and remember what they learn. Apps you can download today. Vibe coding live on YouTube." width="900">
+</p>
 
 <p align="center">
   <b>I love building, and right now I get to build the most exciting stuff out there.</b><br>
@@ -39,6 +41,11 @@ More projects are on their way here.
 |---|---|---|
 | **[TrickTic Dictate](https://github.com/TrickTicAI/tricktic-dictate)** | Hold a shortcut, speak, and your words are typed into whatever app you're in. Hebrew, English or both. Runs fully on your machine with local Whisper models, or with your own API key. No account, no tracking. | Rust · Tauri · Kotlin<br>[Download](https://tricktic.com/dictate/) · [Google Play](https://play.google.com/store/apps/details?id=com.tricktic.dictate) |
 | **[TrickTic Courses](https://github.com/TrickTicAI/courses)** | Your own online course school on your own server. Hebrew-first, paid straight into your own Grow or Stripe account, no platform fee. Quizzes, certificates, video, memberships, an API and an MCP server for AI agents. | TypeScript · Next.js · PostgreSQL |
+
+<p align="center">
+  <a href="https://tricktic.com/dictate/#demo"><img src="assets/dictate-demo.webp" alt="TrickTic Dictate: holding the shortcut in a mail draft, the spoken English and then Hebrew sentence lands at the cursor" width="820"></a><br>
+  <sub>TrickTic Dictate in action: hold the shortcut, speak English or Hebrew, and it lands at the cursor. <a href="https://tricktic.com/dictate/#demo">Try it in your browser</a>.</sub>
+</p>
 
 ## 🧪 What else I'm building
 

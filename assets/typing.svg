@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56">
+<style>
+text{font-family:"JetBrains Mono","SF Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace;font-size:24px;fill:#7cb7ff}
+.l{opacity:0}
+@keyframes blink{50%{opacity:0}}
+.c{animation:blink 1s step-end infinite;fill:#ffb860}
+@keyframes w0{0%{width:0}8.000%{width:475.2px}16.000%{width:475.2px;animation-timing-function:steps(33)}18.500%{width:0}100%{width:0}}
+@keyframes x0{0%{transform:translateX(0)}8.000%{transform:translateX(475.2px)}16.000%{transform:translateX(475.2px);animation-timing-function:steps(33)}18.500%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes o0{0%{opacity:1}19.950%{opacity:1}20.000%{opacity:0}100%{opacity:0}}
+#g0{animation:o0 20.0s step-end 0.0s infinite}#r0{animation:w0 20.0s steps(33) 0.0s infinite}#k0{animation:x0 20.0s steps(33) 0.0s infinite}
+@keyframes w1{0%{width:0}8.000%{width:403.2px}16.000%{width:403.2px;animation-timing-function:steps(28)}18.500%{width:0}100%{width:0}}
+@keyframes x1{0%{transform:translateX(0)}8.000%{transform:translateX(403.2px)}16.000%{transform:translateX(403.2px);animation-timing-function:steps(28)}18.500%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes o1{0%{opacity:1}19.950%{opacity:1}20.000%{opacity:0}100%{opacity:0}}
+#g1{animation:o1 20.0s step-end 4.0s infinite}#r1{animation:w1 20.0s steps(28) 4.0s infinite}#k1{animation:x1 20.0s steps(28) 4.0s infinite}
+@keyframes w2{0%{width:0}8.000%{width:388.8px}16.000%{width:388.8px;animation-timing-function:steps(27)}18.500%{width:0}100%{width:0}}
+@keyframes x2{0%{transform:translateX(0)}8.000%{transform:translateX(388.8px)}16.000%{transform:translateX(388.8px);animation-timing-function:steps(27)}18.500%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes o2{0%{opacity:1}19.950%{opacity:1}20.000%{opacity:0}100%{opacity:0}}
+#g2{animation:o2 20.0s step-end 8.0s infinite}#r2{animation:w2 20.0s steps(27) 8.0s infinite}#k2{animation:x2 20.0s steps(27) 8.0s infinite}
+@keyframes w3{0%{width:0}8.000%{width:388.8px}16.000%{width:388.8px;animation-timing-function:steps(27)}18.500%{width:0}100%{width:0}}
+@keyframes x3{0%{transform:translateX(0)}8.000%{transform:translateX(388.8px)}16.000%{transform:translateX(388.8px);animation-timing-function:steps(27)}18.500%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes o3{0%{opacity:1}19.950%{opacity:1}20.000%{opacity:0}100%{opacity:0}}
+#g3{animation:o3 20.0s step-end 12.0s infinite}#r3{animation:w3 20.0s steps(27) 12.0s infinite}#k3{animation:x3 20.0s steps(27) 12.0s infinite}
+@keyframes w4{0%{width:0}8.000%{width:403.2px}16.000%{width:403.2px;animation-timing-function:steps(28)}18.500%{width:0}100%{width:0}}
+@keyframes x4{0%{transform:translateX(0)}8.000%{transform:translateX(403.2px)}16.000%{transform:translateX(403.2px);animation-timing-function:steps(28)}18.500%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes o4{0%{opacity:1}19.950%{opacity:1}20.000%{opacity:0}100%{opacity:0}}
+#g4{animation:o4 20.0s step-end 16.0s infinite}#r4{animation:w4 20.0s steps(28) 16.0s infinite}#k4{animation:x4 20.0s steps(28) 16.0s infinite}
+</style>
+<clipPath id="cp0"><rect id="r0" x="212.4" y="0" width="0" height="56"/></clipPath>
+<g id="g0" class="l"><text x="212.4" y="36.4" textLength="475.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp0)" xml:space="preserve">I build AI agents that write code</text><g id="k0"><rect class="c" x="214.4" y="14.8" width="3" height="26.4"/></g></g>
+<clipPath id="cp1"><rect id="r1" x="248.4" y="0" width="0" height="56"/></clipPath>
+<g id="g1" class="l"><text x="248.4" y="36.4" textLength="403.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp1)" xml:space="preserve">and remember what they learn</text><g id="k1"><rect class="c" x="250.4" y="14.8" width="3" height="26.4"/></g></g>
+<clipPath id="cp2"><rect id="r2" x="255.6" y="0" width="0" height="56"/></clipPath>
+<g id="g2" class="l"><text x="255.6" y="36.4" textLength="388.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp2)" xml:space="preserve">Apps you can download today</text><g id="k2"><rect class="c" x="257.6" y="14.8" width="3" height="26.4"/></g></g>
+<clipPath id="cp3"><rect id="r3" x="255.6" y="0" width="0" height="56"/></clipPath>
+<g id="g3" class="l"><text x="255.6" y="36.4" textLength="388.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp3)" xml:space="preserve">Vibe coding live on YouTube</text><g id="k3"><rect class="c" x="257.6" y="14.8" width="3" height="26.4"/></g></g>
+<clipPath id="cp4"><rect id="r4" x="248.4" y="0" width="0" height="56"/></clipPath>
+<g id="g4" class="l"><text x="248.4" y="36.4" textLength="403.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#cp4)" xml:space="preserve">Always on the frontier of AI</text><g id="k4"><rect class="c" x="250.4" y="14.8" width="3" height="26.4"/></g></g>
+</svg>
