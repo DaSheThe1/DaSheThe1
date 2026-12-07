@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://tricktic.com"><img src="assets/banner-animated.webp" alt="Daniel Shedrinsky: vibe coding the future, live on stream" width="100%"></a>
+  <a href="https://tricktic.com"><img src="assets/banner-logo.webp" alt="Daniel Shedrinsky: vibe coding the future, live on stream" width="100%"></a>
 </p>
 
 <p align="center">
