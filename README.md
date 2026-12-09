@@ -40,6 +40,7 @@ More projects are on their way here.
 | Project | What it is | |
 |---|---|---|
 | **[TrickTic Dictate](https://github.com/TrickTicAI/tricktic-dictate)** | Hold a shortcut, speak, and your words are typed into whatever app you're in. Hebrew, English or both. Runs fully on your machine with local Whisper models, or with your own API key. No account, no tracking. | Rust · Tauri · Kotlin<br>[Download](https://tricktic.com/dictate/) · [Google Play](https://play.google.com/store/apps/details?id=com.tricktic.dictate) |
+| **[Brainory](https://github.com/TrickTicAI/brainory)** | Long-term memory for coding agents. It captures what Claude Code, Codex and other agents learn while they work, has a second model review it, recalls the right memories in later sessions and grades whether they actually helped. Runs on your own database. | Rust · PostgreSQL · pgvector · MCP<br>[v0.1.0](https://github.com/TrickTicAI/brainory/releases/latest) · [Live demo](https://tricktic.com/memory/demo/) |
 | **[TrickTic Courses](https://github.com/TrickTicAI/courses)** | Your own online course school on your own server. Hebrew-first, paid straight into your own Grow or Stripe account, no platform fee. Quizzes, certificates, video, memberships, an API and an MCP server for AI agents. | TypeScript · Next.js · PostgreSQL |
 
 <p align="center">
@@ -54,7 +55,6 @@ Every product gets a live demo you can try in the browser at [tricktic.com](http
 | | Product | Status |
 |---|---|---|
 | 🤖 | **[TrickTic ADE](https://tricktic.com/ade/)**: run coding agents on your own machines, follow them from your phone, and answer the moment one needs you. | Invite-only pilot · [Live demo](https://tricktic.com/ade/demo/) |
-| 🧠 | **[TrickTic Memory](https://tricktic.com/memory/)**: long-term memory for coding agents, so what they learn on one task is still there on the next. | Free · open source soon · [Live demo](https://tricktic.com/memory/demo/) |
 | 📇 | **[TrickTic CRM](https://tricktic.com/crm/)**: a lead inbox for my landing-page clients, with every form lead in one place, stages and follow-ups. In Hebrew. | Private pilot · [Live demo](https://tricktic.com/crm/demo/) |
 | 🎬 | **[TrickTic Studio](https://tricktic.com/studio/)**: turn spoken clips into finished videos with captions, B-roll, music and your branding. | In the works · [Live demo](https://tricktic.com/studio/demo/) |
 | ⏱️ | **[TrickTic Timer](https://tricktic.com/timer/)**: many named timers at once, plus workout routines. Offline, no account, no ads. | [On Google Play](https://play.google.com/store/apps/details?id=com.tricktic.timer) |
