@@ -49,7 +49,7 @@ More projects are on their way here.
 |---|---|---|
 | 📇 | **[TrickTic CRM](https://tricktic.com/crm/)**: WhatsApp, Instagram and Messenger in one inbox, plus official receipts and invoices, sales pages, projects, a calendar, automations and an AI assistant. Built for Israeli businesses, in Hebrew. | Live · free to start · [Live demo](https://tricktic.com/crm/demo/) |
 | 🎬 | **[TrickTic Studio](https://tricktic.com/studio/)**: your personal AI video editor, done for you. Talk to the camera, and Studio delivers the finished video with captions, B-roll, music and your branding. | In the works · [Live demo](https://tricktic.com/studio/demo/) |
-| 💼 | **[OopsGotHired](https://oopsgothired.com/)**: a job-search operating system for tech job seekers. Every application, interview, sorted email, task, offer and contract in one private place, with a WhatsApp assistant and phone notifications. | Releasing now · Poland first |
+| 💼 | **[OopsGotHired](https://oopsgothired.com/)**: a job-search operating system for tech job seekers. Every application, interview, sorted email, task, offer and contract in one private place, with a WhatsApp assistant and phone notifications. | Live · [Website](https://oopsgothired.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.oopsgothired.app) · iPhone soon |
 | ⏱️ | **[TrickTic Timer](https://tricktic.com/timer/)**: many named timers at once, plus workout routines. Offline, no account, no ads. | Live · [Google Play](https://play.google.com/store/apps/details?id=com.tricktic.timer) |
 
 ## 🤖 Personal AI tools
@@ -66,8 +66,9 @@ Built for clients on my own landing-page foundation, in Hebrew, with every lead 
 
 **Websites**
 
+- **[tricktic.com](https://tricktic.com/)**: my own site, with every TrickTic product, its live demo, the blog and the live streams.
+- **[ortalamram.co.il](https://ortalamram.co.il/)**: Ortal Amram, permanent makeup, microblading and lip pigmentation. Service pages, area pages and articles.
 - **[peninaphaff.com](https://peninaphaff.com/)**: Penina Phaff, personal guidance for women who experienced sexual abuse. Lectures, podcasts, about and contact pages.
-- **[yarin-architecture.com](https://yarin-architecture.com/)**: Yarin Eliya Avraham, planning and interior design for villas and luxury homes. Services, project gallery and reviews.
 
 **Landing pages**
 
@@ -75,8 +76,7 @@ Built for clients on my own landing-page foundation, in Hebrew, with every lead 
 - **[nataliefainberg.com](https://nataliefainberg.com/)**: Natalie Fainberg, clinical dietitian, weight loss that fits real life.
 - **[ayasofinance.com](https://ayasofinance.com/)**: Avraham Ayaso, personal financial coaching for young people.
 - **[noam-or-never.com](https://noam-or-never.com/)**: Noam Shabi, turning a business owner's story into content that brings customers.
-- **[eliya.trickticmedia.com](https://eliya.trickticmedia.com/)**: Eliya Yitzhak, marketing and mindset coaching for beauty businesses.
-- **[yuval.trickticmedia.com](https://yuval.trickticmedia.com/)**: Yuval Elkobi, guidance for women changing their relationship with money.
+- **[Alon Shlider](https://trickticai.github.io/alon-shlider-website/)**: career coaching for people in high tech.
 
 ## 🧰 What I work with
 
