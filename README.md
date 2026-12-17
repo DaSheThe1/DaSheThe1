@@ -29,9 +29,9 @@
 ## About me
 
 - 🧠 I've ridden every wave of AI since GPT-2, and I try every new model and tool on real work.
-- 🛠️ Started as a system administrator, moved through bigger IT automation and a full ticketing system, then freelance automation (mostly n8n and code).
+- 🛠️ 6 years in IT, from help desk to system administrator to automation expert.
 - 🚀 Quit my job right as I was moving into DevOps to build my own thing. Now it's **TrickTic**: a family of AI-native products, built in public.
-- 🇮🇱 Based in Israel, so most of what I build works in **Hebrew and English**, right to left included.
+- 🇮🇱 From Israel, the Start-Up Nation.
 
 ## 🌍 Open source
 
@@ -41,24 +41,42 @@ More projects are on their way here.
 |---|---|---|
 | **[TrickTic Dictate](https://github.com/TrickTicAI/tricktic-dictate)** | Hold a shortcut, speak, and your words are typed into whatever app you're in. Hebrew, English or both. Runs fully on your machine with local Whisper models, or with your own API key. No account, no tracking. | Rust · Tauri · Kotlin<br>[Download](https://tricktic.com/dictate/) · [Google Play](https://play.google.com/store/apps/details?id=com.tricktic.dictate) |
 | **[Brainory](https://github.com/TrickTicAI/brainory)** | Long-term memory for coding agents. It captures what Claude Code, Codex and other agents learn while they work, has a second model review it, recalls the right memories in later sessions and grades whether they actually helped. Runs on your own database. | Rust · PostgreSQL · pgvector · MCP<br>[v0.1.0](https://github.com/TrickTicAI/brainory/releases/latest) · [Live demo](https://tricktic.com/memory/demo/) |
-| **[TrickTic Courses](https://github.com/TrickTicAI/courses)** | Your own online course school on your own server. Hebrew-first, paid straight into your own Grow or Stripe account, no platform fee. Quizzes, certificates, video, memberships, an API and an MCP server for AI agents. | TypeScript · Next.js · PostgreSQL |
+| **[TrickTic Courses](https://github.com/TrickTicAI/courses)** | Your own online course school on your own server. Hebrew-first, paid straight into your own Grow or Stripe account, no platform fee. Quizzes, certificates, video, memberships, an API and an MCP server for AI agents. | TypeScript · Next.js · PostgreSQL<br>[Website](https://courses.tricktic.com/) |
 
-<p align="center">
-  <a href="https://tricktic.com/dictate/#demo"><img src="assets/dictate-demo.webp" alt="TrickTic Dictate: holding the shortcut in a mail draft, the spoken English and then Hebrew sentence lands at the cursor" width="820"></a><br>
-  <sub>TrickTic Dictate in action: hold the shortcut, speak English or Hebrew, and it lands at the cursor. <a href="https://tricktic.com/dictate/#demo">Try it in your browser</a>.</sub>
-</p>
-
-## 🧪 What else I'm building
-
-Every product gets a live demo you can try in the browser at [tricktic.com](https://tricktic.com).
+## 🚀 Products
 
 | | Product | Status |
 |---|---|---|
-| 🤖 | **[TrickTic ADE](https://tricktic.com/ade/)**: run coding agents on your own machines, follow them from your phone, and answer the moment one needs you. | Invite-only pilot · [Live demo](https://tricktic.com/ade/demo/) |
-| 📇 | **[TrickTic CRM](https://tricktic.com/crm/)**: a lead inbox for my landing-page clients, with every form lead in one place, stages and follow-ups. In Hebrew. | Private pilot · [Live demo](https://tricktic.com/crm/demo/) |
-| 🎬 | **[TrickTic Studio](https://tricktic.com/studio/)**: turn spoken clips into finished videos with captions, B-roll, music and your branding. | In the works · [Live demo](https://tricktic.com/studio/demo/) |
-| ⏱️ | **[TrickTic Timer](https://tricktic.com/timer/)**: many named timers at once, plus workout routines. Offline, no account, no ads. | [On Google Play](https://play.google.com/store/apps/details?id=com.tricktic.timer) |
-| 🌐 | **Landing pages for clients**: fast bilingual sites built on my own landing-page foundation, with leads flowing into TrickTic CRM. | [Work with me](https://tricktic.com/#contact) |
+| 📇 | **[TrickTic CRM](https://tricktic.com/crm/)**: WhatsApp, Instagram and Messenger in one inbox, plus official receipts and invoices, sales pages, projects, a calendar, automations and an AI assistant. Built for Israeli businesses, in Hebrew. | Live · free to start · [Live demo](https://tricktic.com/crm/demo/) |
+| 🎬 | **[TrickTic Studio](https://tricktic.com/studio/)**: your personal AI video editor, done for you. Talk to the camera, and Studio delivers the finished video with captions, B-roll, music and your branding. | In the works · [Live demo](https://tricktic.com/studio/demo/) |
+| 💼 | **[OopsGotHired](https://oopsgothired.com/)**: a job-search operating system for tech job seekers. Every application, interview, sorted email, task, offer and contract in one private place, with a WhatsApp assistant and phone notifications. | Releasing now · Poland first |
+| ⏱️ | **[TrickTic Timer](https://tricktic.com/timer/)**: many named timers at once, plus workout routines. Offline, no account, no ads. | Live · [Google Play](https://play.google.com/store/apps/details?id=com.tricktic.timer) |
+
+## 🤖 Personal AI tools
+
+The tools I run my own work on.
+
+| | Tool | Status |
+|---|---|---|
+| 🛰️ | **[TrickTic ADE](https://tricktic.com/ade/)**: run coding agents on my own machines, follow them from my phone, and answer the moment one needs me. | Invite-only pilot · [Live demo](https://tricktic.com/ade/demo/) |
+
+## 🌐 Websites and landing pages
+
+Built for clients on my own landing-page foundation, in Hebrew, with every lead going straight into TrickTic CRM. Click through any of them. [Want one?](https://tricktic.com/#contact)
+
+**Websites**
+
+- **[peninaphaff.com](https://peninaphaff.com/)**: Penina Phaff, personal guidance for women who experienced sexual abuse. Lectures, podcasts, about and contact pages.
+- **[yarin-architecture.com](https://yarin-architecture.com/)**: Yarin Eliya Avraham, planning and interior design for villas and luxury homes. Services, project gallery and reviews.
+
+**Landing pages**
+
+- **[yaelcohen1.com](https://yaelcohen1.com/)**: Yael Cohen, confidence and charisma in front of an audience and a camera.
+- **[nataliefainberg.com](https://nataliefainberg.com/)**: Natalie Fainberg, clinical dietitian, weight loss that fits real life.
+- **[ayasofinance.com](https://ayasofinance.com/)**: Avraham Ayaso, personal financial coaching for young people.
+- **[noam-or-never.com](https://noam-or-never.com/)**: Noam Shabi, turning a business owner's story into content that brings customers.
+- **[eliya.trickticmedia.com](https://eliya.trickticmedia.com/)**: Eliya Yitzhak, marketing and mindset coaching for beauty businesses.
+- **[yuval.trickticmedia.com](https://yuval.trickticmedia.com/)**: Yuval Elkobi, guidance for women changing their relationship with money.
 
 ## 🧰 What I work with
 
@@ -81,9 +99,10 @@ Every product gets a live demo you can try in the browser at [tricktic.com](http
 
 ## 📦 Earlier work
 
+High school projects, from before the AI era.
+
 - **[Gomoku](https://github.com/DaSheThe1/Gomoku)**: a Java Swing Gomoku game with an AI opponent, save and load, and undo.
 - **[Snakes and Ladders](https://github.com/DaSheThe1/snakes-and-ladders)**: an Android game with login and registration against a Python server.
-- **n8n workflows** in my [gists](https://gist.github.com/DaSheThe1): automatic error handling for every workflow, a crypto price alert system, and a crawl-and-RAG book recommender on Supabase.
 
 ---
 
