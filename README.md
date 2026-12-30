@@ -42,6 +42,7 @@ More projects are on their way here.
 | **[TrickTic Dictate](https://github.com/TrickTicAI/tricktic-dictate)** | Hold a shortcut, speak, and your words are typed into whatever app you're in. Hebrew, English or both. Runs fully on your machine with local Whisper models, or with your own API key. No account, no tracking. | Rust · Tauri · Kotlin<br>[Download](https://tricktic.com/dictate/) · [Google Play](https://play.google.com/store/apps/details?id=com.tricktic.dictate) |
 | **[Brainory](https://github.com/TrickTicAI/brainory)** | Long-term memory for coding agents. It captures what Claude Code, Codex and other agents learn while they work, has a second model review it, recalls the right memories in later sessions and grades whether they actually helped. Runs on your own database. | Rust · PostgreSQL · pgvector · MCP<br>[v0.1.0](https://github.com/TrickTicAI/brainory/releases/latest) · [Live demo](https://tricktic.com/memory/demo/) |
 | **[TrickTic Courses](https://github.com/TrickTicAI/courses)** | Your own online course school on your own server. Hebrew-first, paid straight into your own Grow or Stripe account, no platform fee. Quizzes, certificates, video, memberships, an API and an MCP server for AI agents. | TypeScript · Next.js · PostgreSQL<br>[Website](https://courses.tricktic.com/) |
+| **[Traffic Abuser](https://github.com/TrickTicAI/traffic-abuser)** | First-person parkour across the roofs of moving trucks. Sprint, slide, wall-kick and double-jump from truck to truck while roads split, bridges drop and cranes swing overhead. Touch the road and you're out. | Godot · GDScript<br>[Play in the browser](https://traffic-abuser.tricktic.com/) · [Download for Windows and Linux](https://github.com/TrickTicAI/traffic-abuser/releases/latest) |
 
 ## 🚀 Products
 
@@ -50,7 +51,6 @@ More projects are on their way here.
 | 📇 | **[TrickTic CRM](https://tricktic.com/crm/)**: WhatsApp, Instagram and Messenger in one inbox, plus official receipts and invoices, sales pages, projects, a calendar, automations and an AI assistant. Built for Israeli businesses, in Hebrew. | Live · free to start · [Live demo](https://tricktic.com/crm/demo/) |
 | 🎬 | **[TrickTic Studio](https://tricktic.com/studio/)**: your personal AI video editor, done for you. Talk to the camera, and Studio delivers the finished video with captions, B-roll, music and your branding. | In the works · [Live demo](https://tricktic.com/studio/demo/) |
 | 💼 | **[OopsGotHired](https://oopsgothired.com/)**: a job-search operating system for tech job seekers. Every application, interview, sorted email, task, offer and contract in one private place, with a WhatsApp assistant and phone notifications. | Live · [Website](https://oopsgothired.com/) · [Google Play](https://play.google.com/store/apps/details?id=com.oopsgothired.app) · iPhone soon |
-| 🚚 | **[Traffic Abuser](https://traffic-abuser.tricktic.com/)**: a 3D action game where you run across highway traffic by jumping from truck to truck, through branching roads, crossroads and roads that end. Built in Godot. | Playable in the browser · [Play now](https://traffic-abuser.tricktic.com/) |
 | ⏱️ | **[TrickTic Timer](https://tricktic.com/timer/)**: many named timers at once, plus workout routines. Offline, no account, no ads. | Live · [Google Play](https://play.google.com/store/apps/details?id=com.tricktic.timer) |
 
 ## 🤖 Personal AI tools
@@ -63,12 +63,13 @@ The tools I run my own work on.
 
 ## 🌐 Websites and landing pages
 
-Built for clients on my own landing-page foundation, in Hebrew, with every lead going straight into TrickTic CRM. Click through any of them. [Want one?](https://tricktic.com/#contact)
+Built for clients on my own landing-page foundation, in Hebrew and English, with every lead going straight into TrickTic CRM. Click through any of them. [Want one?](https://tricktic.com/#contact)
 
 **Websites**
 
 - **[tricktic.com](https://tricktic.com/)**: my own site, with every TrickTic product, its live demo, the blog and the live streams.
 - **[ortalamram.co.il](https://ortalamram.co.il/)**: Ortal Amram, permanent makeup, microblading and lip pigmentation. Service pages, area pages and articles.
+- **[Art Rent a Car](https://trickticai.github.io/rentacarart-website/)**: car rental in Montenegro, in English, with Montenegro road-trip and driving guides. A full rebuild, about to replace their current site.
 - **[peninaphaff.com](https://peninaphaff.com/)**: Penina Phaff, personal guidance for women who experienced sexual abuse. Lectures, podcasts, about and contact pages.
 
 **Landing pages**
@@ -78,6 +79,7 @@ Built for clients on my own landing-page foundation, in Hebrew, with every lead 
 - **[ayasofinance.com](https://ayasofinance.com/)**: Avraham Ayaso, personal financial coaching for young people.
 - **[noam-or-never.com](https://noam-or-never.com/)**: Noam Shabi, turning a business owner's story into content that brings customers.
 - **[Alon Shlider](https://trickticai.github.io/alon-shlider-website/)**: career coaching for people in high tech.
+- **[Yarden Peri](https://trickticai.github.io/yarden-peri-website/)**: parenting guidance, home education and Montessori.
 
 ## 🧰 What I work with
 
